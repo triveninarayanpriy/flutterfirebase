@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "524628641279",
+    "project_id": "hackslash-nougat-form",
+    "storage_bucket": "hackslash-nougat-form.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:524628641279:android:ec7a305afcaa1b54a493ca",
+        "android_client_info": {
+          "package_name": "com.example.firebase_form_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMzwSKbzZvLvRMWIEjRZYrIC4dwPkOAsc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
